@@ -78,5 +78,6 @@
   },
   "contentPending": "Sorani medical copy for this section is pending professional translation.",
   "errorLoad": "We couldn’t load this week’s discovery. Please try again.",
-  "safetyBanner": "Educational only. Not a substitute for professional medical care."
+  "safetyBanner": "Educational only. Not a substitute for professional medical care.",
+  "situationAsOf": "As of"
 }

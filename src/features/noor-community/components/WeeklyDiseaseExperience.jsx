@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { t, L, isPending } from "../i18n/index.js";
+import AwarenessArticle from "./AwarenessArticle.jsx";
 import BodyArt from "./BodyArt.jsx";
 import { updateDiseaseProgress, getDiseaseProgress } from "../utils/storage.js";
 
@@ -23,6 +24,39 @@ function ListBlock({ items, lang, tx }) {
 }
 
 export default function WeeklyDiseaseExperience({
+  lang,
+  disease,
+  state,
+  setState,
+  onQuiz,
+  onBack,
+}) {
+  if (disease?.layout === "awareness") {
+    return (
+      <AwarenessArticle
+        lang={lang}
+        disease={disease}
+        state={state}
+        setState={setState}
+        onQuiz={onQuiz}
+        onBack={onBack}
+      />
+    );
+  }
+
+  return (
+    <WeeklyDiseaseLesson
+      lang={lang}
+      disease={disease}
+      state={state}
+      setState={setState}
+      onQuiz={onQuiz}
+      onBack={onBack}
+    />
+  );
+}
+
+function WeeklyDiseaseLesson({
   lang,
   disease,
   state,
