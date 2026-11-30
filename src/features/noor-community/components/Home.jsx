@@ -53,13 +53,19 @@ export default function Home({ lang, current, all, state, onStart, onArchive, on
 
       <section className="noor-section">
         <p className="noor-label">{tx("thisWeek")}</p>
-        <button type="button" className="noor-card noor-card--tap noor-week-card" onClick={onStart}>
+        <button
+          type="button"
+          className={`noor-card noor-card--tap noor-week-card${current.layout === "awareness" ? " noor-week-card--feature" : ""}`}
+          onClick={onStart}
+        >
           <div className="noor-week-card__art">
             <BodyArt kind={current.heroIllustration} className="noor-body-svg" />
           </div>
           <div>
+            {current.kicker && <p className="noor-label">{L(current.kicker, lang)}</p>}
             <h3 className="noor-display">{L(current.title, lang)}</h3>
-            <p>{L(current.shortTitle, lang)}</p>
+            <p>{L(current.subtitle, lang) || L(current.shortTitle, lang)}</p>
+            {current.statement && <p className="noor-feature-card__line">{L(current.statement, lang)}</p>}
             <div className="noor-meta">
               <span className="noor-chip">
                 <Clock size={14} />

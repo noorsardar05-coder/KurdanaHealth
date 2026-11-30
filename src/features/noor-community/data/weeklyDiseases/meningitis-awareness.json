@@ -1,0 +1,498 @@
+{
+  "id": "meningitis-awareness",
+  "slug": "meningitis-awareness",
+  "layout": "awareness",
+  "weekNumber": 3,
+  "releaseDate": "2026-11-30",
+  "estimatedMinutes": 7,
+  "bodySystem": "nervous",
+  "heroIllustration": "meninges",
+  "category": {
+    "en": "Health Awareness",
+    "ckb": "ئاگاداری تەندروستی"
+  },
+  "kicker": {
+    "en": "Disease of the Week",
+    "ckb": "نەخۆشیی هەفتە"
+  },
+  "badge": {
+    "id": "aware-not-afraid",
+    "en": "Aware, Not Afraid",
+    "ckb": "ئاگادار، نەک ترس"
+  },
+  "title": {
+    "en": "Meningitis",
+    "ckb": "هەوکردنی پەردەی مێشک"
+  },
+  "shortTitle": {
+    "en": "Understanding it before fearing it.",
+    "ckb": "تێگەیشتن، پێش ئەوەی بترسین."
+  },
+  "subtitle": {
+    "en": "Understanding it before fearing it.",
+    "ckb": "تێگەیشتن، پێش ئەوەی بترسین."
+  },
+  "statement": {
+    "en": "Awareness, not panic.",
+    "ckb": "ئاگاداری، نەک ترس."
+  },
+  "lead": [
+    {
+      "en": "Recently, meningitis has become a topic of discussion across Iraq. Naturally, people have questions, especially parents and students.",
+      "ckb": "ئەم دواییە هەوکردنی پەردەی مێشک بووەتە بابەتی گفتوگۆ لە سەرانسەری عێراق. سروشتییە خەڵک پرسیار بکەن، بەتایبەت دایک و باوک و قوتابیان."
+    },
+    {
+      "en": "But let's pause for a moment. What is meningitis, how does it spread, and what should we actually know?",
+      "ckb": "با کەمێک بوەستین. ئەم نەخۆشییە چییە، چۆن دەگوازرێتەوە، و پێویستە لە ڕاستیدا چی بزانین؟"
+    }
+  ],
+  "introduction": {
+    "en": "Meningitis is inflammation of the protective membranes surrounding the brain and spinal cord. It can be caused by viruses, bacteria, fungi and other microorganisms. Bacterial meningitis can be particularly serious and needs immediate medical attention. This week’s note is about understanding the illness calmly: awareness, not panic.",
+    "ckb": "هەوکردنی پەردەی مێشک بریتییە لە هەوکردنی ئەو پەردانەی مێشک و دڕکەپەتک دەپارێزن. دەکرێت ڤایرۆس، بەکتریا، قارچک و میکرۆئۆرگانیزمی تر ببنە هۆی. جۆری بەکتریایی دەتوانێت زۆر مەترسیدار بێت و پێویستی بە چاودێری پزیشکی خێرا هەیە. بابەتی ئەم هەفتەیە بۆ تێگەیشتنی ئارامە: ئاگاداری، نەک ترس."
+  },
+  "sections": [
+    {
+      "n": { "en": "01", "ckb": "٠١" },
+      "title": {
+        "en": "What is meningitis?",
+        "ckb": "هەوکردنی پەردەی مێشک چییە؟"
+      },
+      "paragraphs": [
+        {
+          "en": "Meningitis is inflammation of the protective membranes surrounding the brain and spinal cord.",
+          "ckb": "هەوکردنی پەردەی مێشک بریتییە لە هەوکردنی ئەو پەردانەی دەوری مێشک و دڕکەپەتک دەدەن و دەیپارێزن."
+        },
+        {
+          "en": "It can be caused by viruses, bacteria, fungi and other microorganisms.",
+          "ckb": "دەکرێت ڤایرۆس، بەکتریا، قارچک و میکرۆئۆرگانیزمی تر ببنە هۆی."
+        }
+      ],
+      "callout": {
+        "label": { "en": "Worth knowing", "ckb": "شتێک کە گرنگە بیزانین" },
+        "text": {
+          "en": "Bacterial meningitis can be particularly serious and requires immediate medical attention.",
+          "ckb": "جۆری بەکتریایی دەتوانێت زۆر مەترسیدار بێت و پێویستی بە چاودێری پزیشکی خێرا هەیە."
+        }
+      }
+    },
+    {
+      "n": { "en": "02", "ckb": "٠٢" },
+      "title": {
+        "en": "How can it spread?",
+        "ckb": "چۆن دەگوازرێتەوە؟"
+      },
+      "paragraphs": [
+        {
+          "en": "It depends on the cause.",
+          "ckb": "ئەمە بەپێی هۆکارەکە دەگۆڕێت."
+        },
+        {
+          "en": "Some bacteria and viruses can spread through respiratory droplets, throat or saliva secretions, particularly during close or prolonged contact.",
+          "ckb": "هەندێک بەکتریا و ڤایرۆس لە ڕێگەی دڵۆپی هەناسە، یان لیکی قوڕگ و دەمەوە دەگوازرێنەوە، بەتایبەت کاتێک پەیوەندی نزیک یان درێژخایەن هەبێت."
+        },
+        {
+          "en": "This is why basic hygiene and avoiding the sharing of drinks or personal items matter.",
+          "ckb": "لەبەر ئەوەیە پاکوخاوێنی ئاسایی و دوورکەوتنەوە لە هاوبەشکردنی خواردنەوە و شتی کەسی گرنگە."
+        }
+      ]
+    },
+    {
+      "n": { "en": "03", "ckb": "٠٣" },
+      "title": {
+        "en": "What signs should we recognize?",
+        "ckb": "کام نیشانە پێویستە بناسین؟"
+      },
+      "intro": {
+        "en": "Pay attention to:",
+        "ckb": "ئەم نیشانانە لەبەرچاو بگرە:"
+      },
+      "items": [
+        { "en": "Fever", "ckb": "تای" },
+        { "en": "Severe headache", "ckb": "سەرئێشەی توند" },
+        { "en": "Stiff neck", "ckb": "ڕەقبوونی مل" },
+        { "en": "Nausea or vomiting", "ckb": "دڵتێکەڵاوی یان ڕشانەوە" },
+        { "en": "Sensitivity to light", "ckb": "هەستیاری بە ڕووناکی" },
+        { "en": "Confusion or unusual drowsiness", "ckb": "سەرلێشێواوی یان خەوی نائاسایی" }
+      ],
+      "paragraphs": [
+        {
+          "en": "These symptoms do not always appear together.",
+          "ckb": "ئەم نیشانانە هەمیشە پێکەوە دەرناکەون."
+        }
+      ],
+      "important": {
+        "label": { "en": "Important", "ckb": "گرنگ" },
+        "text": {
+          "en": "Suspected meningitis needs urgent medical assessment. Do not wait for all symptoms to appear.",
+          "ckb": "ئەگەر گومانی هەوکردنی پەردەی مێشک هەبوو، پێویستە خێرا پزیشک ببینرێت. چاوەڕێی هەموو نیشانەکان مەکە."
+        }
+      }
+    },
+    {
+      "n": { "en": "04", "ckb": "٠٤" },
+      "title": {
+        "en": "What can we do to stay safe?",
+        "ckb": "چۆن خۆمان بپارێزین؟"
+      },
+      "intro": {
+        "en": "Small habits matter:",
+        "ckb": "خووە بچووکەکان گرنگن:"
+      },
+      "items": [
+        { "en": "Wash your hands regularly.", "ckb": "دەستەکانت بەردەوام بشۆ." },
+        { "en": "Cover your mouth when coughing or sneezing.", "ckb": "کاتی کۆکە و پژمین، دەم و لووت دابپۆشە." },
+        { "en": "Avoid sharing drinks and personal items.", "ckb": "خواردنەوە و شتی کەسی هاوبەش مەکە." },
+        {
+          "en": "Keep vaccinations up to date according to medical recommendations.",
+          "ckb": "کوتانەکانت بەپێی ڕێنمایی پزیشکی نوێ بکەرەوە."
+        },
+        {
+          "en": "Seek medical attention if concerning symptoms develop.",
+          "ckb": "ئەگەر نیشانەی نیگەرانکەر دەرکەوت، پزیشک ببینە."
+        }
+      ]
+    },
+    {
+      "n": { "en": "05", "ckb": "٠٥" },
+      "kind": "situation",
+      "title": {
+        "en": "What is happening in Kurdistan?",
+        "ckb": "چی لە کوردستان ڕوودەدات؟"
+      },
+      "date": {
+        "en": "29 November 2026",
+        "ckb": "٢٩ی تشرینی دووەمی ٢٠٢٦"
+      },
+      "paragraphs": [
+        {
+          "en": "Meningitis has been widely discussed in Iraq. Public concern and an officially declared outbreak are not the same thing.",
+          "ckb": "ئەم بابەتە لە عێراق بووەتە جێی گفتوگۆ. نیگەرانی خەڵک و ڕاگەیاندنی فەرمیی پەتا یەک شت نین."
+        },
+        {
+          "en": "On 29 November 2026, the Kurdistan Region Ministry of Health said it had not found evidence of a meningitis outbreak, or of an unusual rise in cases, in the Region. It described the cases on record as isolated and similar to previous years, and said there was no need to stop classes or everyday activities. Health teams continue to watch schools and public places.",
+          "ckb": "لە ٢٩ی تشرینی دووەمی ٢٠٢٦، وەزارەتی تەندروستیی هەرێمی کوردستان گوتی هیچ بەڵگەیەکی بڵاوبوونەوەی هەوکردنی پەردەی مێشک، یان زیادبوونێکی نائاسایی، لە هەرێم نەدۆزیوەتەوە. باری تۆمارکراو وەک حاڵەتی دابڕاو و هاوشێوەی ساڵانی پێشوو وەسفی کرد، و گوتی پێویست ناکات خوێندن یان ژیانی ڕۆژانە ڕابگیرێت. تیمەکانی تەندروستی بەردەوامن لە چاودێری قوتابخانە و شوێنە گشتییەکان."
+        },
+        {
+          "en": "The same day, Sulaymaniyah health officials reported three cases of viral meningitis in children. They said the children were stable, that no deaths had been reported in those cases, and that they had not seen the illness spread further.",
+          "ckb": "هەمان ڕۆژ، دەزگا تەندروستییەکانی سلێمانی سێ حاڵەتی هەوکردنی ڤایرۆسیی پەردەی مێشکیان لە منداڵاندا ڕاگەیاند. گوتیان بارودۆخی منداڵەکان جێگیرە، مردن لەو حاڵەتانەدا ڕانەگەیەنراوە، و نیشانەی بڵاوبوونەوەی زیاتریان نەبینیوە."
+        },
+        {
+          "en": "Iraq’s Ministry of Health also said the national situation should not be called an epidemic. The minister said many of the figures discussed for 2026 are suspected cases, not all of them confirmed. School closures mentioned that week were described as a local precaution in Wasit province, not a decision for the Kurdistan Region.",
+          "ckb": "وەزارەتی تەندروستیی عێراقیش گوتی بارودۆخی وڵات نابێت بە پەتا ناوببرێت. وەزیر گوتی زۆرێک لەو ژمارانەی بۆ ٢٠٢٦ باس دەکرێن حاڵەتی گومانلێکراون، نەک هەموویان پشتڕاستکراو. داخستنی قوتابخانە کە ئەو هەفتەیە باسی کرا، وەک ڕێکاری خۆپارێزیی ناوخۆیی لە پارێزگای واست باسکرا، نەک بڕیارێک بۆ هەرێمی کوردستان."
+        }
+      ],
+      "important": {
+        "label": { "en": "Follow official updates", "ckb": "شوێن ڕاگەیاندنی فەرمی بکەون" },
+        "text": {
+          "en": "Health authorities continue to monitor the situation. Follow official health announcements for reliable updates. This note reflects public statements reported on 29–30 November 2026. It is not a live case count, and it can change.",
+          "ckb": "دەسەڵاتە تەندروستییەکان بەردەوامن لە چاودێریکردنی بارودۆخەکە. بۆ زانیاریی متمانەپێکراو، شوێن ڕاگەیاندنە فەرمییەکانی تەندروستی بکەون. ئەم کورتەیە لەسەر ئەو لێدوانە گشتیانەیە کە لە ٢٩–٣٠ی تشرینی دووەمی ٢٠٢٦ بڵاوکرانەوە. ژمارەیەکی زیندووی حاڵەتەکان نییە و دەکرێت بگۆڕێت."
+        }
+      }
+    }
+  ],
+  "closing": {
+    "kicker": {
+      "en": "A message from Noor Community",
+      "ckb": "پەیامێک لە کۆمەڵگەی نوور"
+    },
+    "headline": {
+      "en": "THIS IS NOT A LOCKDOWN. THE PURPOSE IS SIMPLY AWARENESS.",
+      "ckb": "ئەمە لاکداون نییە، مەبەست تەنها ئاگادارکردنەوەیە."
+    },
+    "paragraphs": [
+      {
+        "en": "We are here to help people understand, not to frighten ourselves or those around us.",
+        "ckb": "ئێمە لێرەین بۆ ئەوەی زانیاریمان هەبێت، نەک بۆ ئەوەی خۆمان و ئەوانی دەوروبەرمان بترسێنین."
+      },
+      {
+        "en": "Recognizing symptoms, knowing how to protect ourselves, and relying on trustworthy sources are important steps toward protecting our health and our community.",
+        "ckb": "ناسینی نیشانەکان، زانینی ڕێگاکانی پاراستن و پشتبەستن بە سەرچاوەی باوەڕپێکراو، هەنگاوی گرنگن بۆ پاراستنی تەندروستیی خۆمان و کۆمەڵگەکەمان."
+      }
+    ],
+    "emphasis": {
+      "en": "Let's approach this topic with awareness, not fear.",
+      "ckb": "با بەئاگایی مامەڵە لەگەڵ ئەم بابەتە بکەین، نەک بە ترس."
+    },
+    "sign": {
+      "en": "NOOR COMMUNITY | KurdanaHealth",
+      "ckb": "کۆمەڵگەی نوور | KurdanaHealth"
+    }
+  },
+  "flow": [
+    {
+      "en": "Protective membranes surround the brain and spinal cord.",
+      "ckb": "پەردەی پارێزەر دەوری مێشک و دڕکەپەتک دەدات."
+    },
+    {
+      "en": "Some viruses and bacteria can inflame those membranes.",
+      "ckb": "هەندێک ڤایرۆس و بەکتریا دەتوانن ئەو پەردانە هەو بکەن."
+    },
+    {
+      "en": "Fever, severe headache, a stiff neck and other signs need urgent assessment — do not wait for every symptom.",
+      "ckb": "تای، سەرئێشەی توند، ڕەقبوونی مل و نیشانەی تر پێویستیان بە هەڵسەنگاندنی خێرا هەیە — چاوەڕێی هەموو نیشانەکان مەکە."
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "fever",
+      "title": { "en": "Fever", "ckb": "تای" },
+      "detail": {
+        "en": "A raised temperature can be one of the signs. It does not confirm meningitis by itself.",
+        "ckb": "بەرزی پلەی گەرمی دەتوانێت یەکێک بێت لە نیشانەکان. بە تەنها هەوکردنی پەردەی مێشک پشتڕاست ناکاتەوە."
+      }
+    },
+    {
+      "id": "headache",
+      "title": { "en": "Severe headache", "ckb": "سەرئێشەی توند" },
+      "detail": {
+        "en": "A headache that feels unusually severe deserves prompt medical attention, especially with other signs.",
+        "ckb": "سەرئێشەیەک کە نائاسایی توند بێت، پێویستی بە سەردانی خێرای پزیشک هەیە، بەتایبەت ئەگەر نیشانەی تریشی لەگەڵدا بێت."
+      }
+    },
+    {
+      "id": "neck",
+      "title": { "en": "Stiff neck", "ckb": "ڕەقبوونی مل" },
+      "detail": {
+        "en": "Difficulty bending the neck can be a warning sign and should not be watched at home.",
+        "ckb": "سەختی چەماندنەوەی مل دەتوانێت نیشانەی ئاگادارکەرەوە بێت و نابێت لە ماڵەوە چاودێری بکرێت."
+      }
+    },
+    {
+      "id": "nausea",
+      "title": { "en": "Nausea or vomiting", "ckb": "دڵتێکەڵاوی یان ڕشانەوە" },
+      "detail": {
+        "en": "Feeling sick or vomiting can appear with the other signs. They do not always come together.",
+        "ckb": "دڵتێکەڵاوی یان ڕشانەوە دەکرێت لەگەڵ نیشانەکانی تر دەربکەوێت. هەمیشە پێکەوە نایەن."
+      }
+    },
+    {
+      "id": "light",
+      "title": { "en": "Sensitivity to light", "ckb": "هەستیاری بە ڕووناکی" },
+      "detail": {
+        "en": "Light that suddenly feels painful or hard to tolerate is a sign to take seriously.",
+        "ckb": "ڕووناکییەک کە لەناکاو ئازاربدەر یان قورس بێت، نیشانەیەکە پێویستە بە جددی وەربگیرێت."
+      }
+    },
+    {
+      "id": "confusion",
+      "title": { "en": "Confusion or unusual drowsiness", "ckb": "سەرلێشێواوی یان خەوی نائاسایی" },
+      "detail": {
+        "en": "Confusion, or sleepiness that is not usual for the person, needs urgent medical assessment.",
+        "ckb": "سەرلێشێواوی، یان خەوێک کە بۆ ئەو کەسە ئاسایی نییە، پێویستی بە هەڵسەنگاندنی پزیشکی خێرا هەیە."
+      }
+    }
+  ],
+  "causes": [
+    {
+      "en": "Viruses, bacteria, fungi and other microorganisms",
+      "ckb": "ڤایرۆس، بەکتریا، قارچک و میکرۆئۆرگانیزمی تر"
+    },
+    {
+      "en": "Some bacteria and viruses spread by respiratory droplets or saliva during close or prolonged contact",
+      "ckb": "هەندێک بەکتریا و ڤایرۆس لە کاتی پەیوەندی نزیک یان درێژخایەن لە ڕێگەی دڵۆپی هەناسە یان لیکی دەمەوە دەگوازرێنەوە"
+    }
+  ],
+  "riskFactors": [
+    {
+      "en": "Close or prolonged contact with someone who has a contagious cause",
+      "ckb": "پەیوەندی نزیک یان درێژخایەن لەگەڵ کەسێک کە هۆکارەکەی دەگوازرێتەوە"
+    },
+    {
+      "en": "Sharing drinks or personal items",
+      "ckb": "هاوبەشکردنی خواردنەوە یان شتی کەسی"
+    },
+    {
+      "en": "Missing vaccinations recommended by a clinician",
+      "ckb": "نەکردنی ئەو کوتانانەی پزیشک پێشنیاری دەکات"
+    }
+  ],
+  "diagnosis": [
+    {
+      "en": "Urgent clinical assessment when meningitis is suspected",
+      "ckb": "هەڵسەنگاندنی پزیشکی خێرا کاتێک گومانی هەوکردنی پەردەی مێشک هەبێت"
+    },
+    {
+      "en": "Examination and tests chosen by a clinician — not by symptoms alone",
+      "ckb": "پشکنین و شیکاری کە پزیشک هەڵیدەبژێرێت — نەک تەنها بە نیشانە"
+    }
+  ],
+  "treatment": [
+    {
+      "en": "Treatment depends on the cause and must be decided by a qualified clinician",
+      "ckb": "چارەسەر بەپێی هۆکارەکە دەگۆڕێت و دەبێت پزیشکی پسپۆڕ بڕیاری لەسەر بدات"
+    },
+    {
+      "en": "Bacterial meningitis is a medical emergency",
+      "ckb": "هەوکردنی بەکتریایی پەردەی مێشک حاڵەتێکی فریاکەوتنی پزیشکییە"
+    }
+  ],
+  "prevention": [
+    {
+      "en": "Wash your hands regularly.",
+      "ckb": "دەستەکانت بەردەوام بشۆ."
+    },
+    {
+      "en": "Cover your mouth when coughing or sneezing.",
+      "ckb": "کاتی کۆکە و پژمین، دەم و لووت دابپۆشە."
+    },
+    {
+      "en": "Avoid sharing drinks and personal items.",
+      "ckb": "خواردنەوە و شتی کەسی هاوبەش مەکە."
+    },
+    {
+      "en": "Keep vaccinations up to date according to medical recommendations.",
+      "ckb": "کوتانەکانت بەپێی ڕێنمایی پزیشکی نوێ بکەرەوە."
+    },
+    {
+      "en": "Seek medical attention if concerning symptoms develop.",
+      "ckb": "ئەگەر نیشانەی نیگەرانکەر دەرکەوت، پزیشک ببینە."
+    }
+  ],
+  "myths": [
+    {
+      "myth": {
+        "en": "Hearing about meningitis means daily life is in lockdown.",
+        "ckb": "بیستنی باسی هەوکردنی پەردەی مێشک واتای لاکداونی ژیانی ڕۆژانەیە."
+      },
+      "fact": {
+        "en": "This is not a lockdown. The purpose is awareness, not panic.",
+        "ckb": "ئەمە لاکداون نییە. مەبەست ئاگادارکردنەوەیە، نەک ترس."
+      }
+    },
+    {
+      "myth": {
+        "en": "You should wait until every symptom appears before seeing a doctor.",
+        "ckb": "پێویستە چاوەڕێ بکەیت هەموو نیشانەکان دەربکەون، پاشان پزیشک ببینیت."
+      },
+      "fact": {
+        "en": "Suspected meningitis needs urgent medical assessment. Symptoms do not always appear together.",
+        "ckb": "گومانی هەوکردنی پەردەی مێشک پێویستی بە هەڵسەنگاندنی پزیشکی خێرا هەیە. نیشانەکان هەمیشە پێکەوە دەرناکەون."
+      }
+    },
+    {
+      "myth": {
+        "en": "Every kind of meningitis is the same and equally urgent.",
+        "ckb": "هەموو جۆرەکانی هەوکردنی پەردەی مێشک وەک یەکن و هەمان پەلەیان هەیە."
+      },
+      "fact": {
+        "en": "Causes differ. Bacterial meningitis can be particularly serious and needs immediate care. Only a clinician can tell them apart.",
+        "ckb": "هۆکارەکان جیاوازن. جۆری بەکتریایی دەتوانێت زۆر مەترسیدار بێت و پێویستی بە چاودێری خێرا هەیە. تەنها پزیشک دەتوانێت جیاوازییان بکات."
+      }
+    }
+  ],
+  "funFacts": [
+    {
+      "en": "The meninges are the thin protective layers wrapped around the brain and spinal cord.",
+      "ckb": "پەردەکانی مێشک چینە ناسکە پارێزەرەکانن کە دەوری مێشک و دڕکەپەتک دەدەن."
+    },
+    {
+      "en": "Viral and bacterial meningitis are not the same illness in terms of urgency and treatment.",
+      "ckb": "هەوکردنی ڤایرۆسی و بەکتریایی لە ڕووی پەلە و چارەسەرەوە یەک نەخۆشی نین."
+    }
+  ],
+  "seekHelp": [
+    {
+      "en": "Fever with severe headache, a stiff neck, vomiting, sensitivity to light, confusion, or unusual drowsiness",
+      "ckb": "تای لەگەڵ سەرئێشەی توند، ڕەقبوونی مل، ڕشانەوە، هەستیاری بە ڕووناکی، سەرلێشێواوی، یان خەوی نائاسایی"
+    },
+    {
+      "en": "Any suspected meningitis — do not wait for the full list of symptoms",
+      "ckb": "هەر گومانێک لە هەوکردنی پەردەی مێشک — چاوەڕێی لیستی تەواوی نیشانەکان مەکە"
+    },
+    {
+      "en": "A child who is unusually sleepy, irritable, or difficult to wake",
+      "ckb": "منداڵێک کە نائاسایی خەوتوو، بێزار، یان بە زەحمەت هەڵدەستێت"
+    }
+  ],
+  "quiz": [
+    {
+      "q": {
+        "en": "Meningitis is inflammation of:",
+        "ckb": "هەوکردنی پەردەی مێشک هەوکردنی چییە؟"
+      },
+      "options": [
+        {
+          "en": "The protective membranes around the brain and spinal cord",
+          "ckb": "ئەو پەردە پارێزەرانەی دەوری مێشک و دڕکەپەتک دەدەن"
+        },
+        {
+          "en": "The stomach lining only",
+          "ckb": "تەنها ناوپۆشی گەدە"
+        },
+        {
+          "en": "The outer skin of the scalp",
+          "ckb": "پێستی دەرەوەی سەر"
+        }
+      ],
+      "correct": 0,
+      "explain": {
+        "en": "Meningitis means those protective membranes are inflamed. Viruses, bacteria, fungi and other microorganisms can be the cause.",
+        "ckb": "هەوکردنی پەردەی مێشک واتای هەوکردنی ئەو پەردە پارێزەرانەیە. ڤایرۆس، بەکتریا، قارچک و میکرۆئۆرگانیزمی تر دەتوانن هۆکار بن."
+      }
+    },
+    {
+      "q": {
+        "en": "If meningitis is suspected, the right step is to:",
+        "ckb": "ئەگەر گومانی هەوکردنی پەردەی مێشک هەبوو، هەنگاوی ڕاست ئەوەیە:"
+      },
+      "options": [
+        {
+          "en": "Wait until every symptom on the list appears",
+          "ckb": "چاوەڕێ بکەیت هەموو نیشانەکانی لیستەکە دەربکەون"
+        },
+        {
+          "en": "Seek urgent medical assessment, even if the symptoms are incomplete",
+          "ckb": "هەڵسەنگاندنی پزیشکی خێرا بکەیت، تەنانەت ئەگەر نیشانەکان تەواو نەبن"
+        },
+        {
+          "en": "Decide the cause yourself and stay at home",
+          "ckb": "خۆت هۆکارەکە دیاری بکەیت و لە ماڵەوە بمێنیتەوە"
+        }
+      ],
+      "correct": 1,
+      "explain": {
+        "en": "The signs do not always appear together. Suspected meningitis needs urgent medical assessment. Bacterial meningitis can be particularly serious.",
+        "ckb": "نیشانەکان هەمیشە پێکەوە دەرناکەون. گومانی هەوکردنی پەردەی مێشک پێویستی بە هەڵسەنگاندنی پزیشکی خێرا هەیە. جۆری بەکتریایی دەتوانێت زۆر مەترسیدار بێت."
+      }
+    },
+    {
+      "q": {
+        "en": "What did health authorities in the Kurdistan Region say on 29 November 2026?",
+        "ckb": "دەسەڵاتە تەندروستییەکانی هەرێمی کوردستان لە ٢٩ی تشرینی دووەمی ٢٠٢٦ چییان گوت؟"
+      },
+      "options": [
+        {
+          "en": "They declared an epidemic and a lockdown across the Region",
+          "ckb": "پەتا و لاکداونیان لە سەرانسەری هەرێم ڕاگەیاند"
+        },
+        {
+          "en": "They reported no evidence of an outbreak or unusual rise, and described cases as isolated",
+          "ckb": "گوتیان بەڵگەی بڵاوبوونەوە یان زیادبوونی نائاسایی نییە، و حاڵەتەکان وەک دابڕاو وەسف کران"
+        },
+        {
+          "en": "They said schools across Kurdistan were closed",
+          "ckb": "گوتیان قوتابخانەکانی سەرانسەری کوردستان داخراون"
+        }
+      ],
+      "correct": 1,
+      "explain": {
+        "en": "The Kurdistan Region Ministry of Health said it had not found evidence of an outbreak or an unusual rise. Public concern is not the same as an officially declared epidemic. Follow official announcements, because this can change.",
+        "ckb": "وەزارەتی تەندروستیی هەرێم گوتی بەڵگەی بڵاوبوونەوە یان زیادبوونی نائاسایی نەدۆزیوەتەوە. نیگەرانی خەڵک هەمان شت نییە لەگەڵ پەتایەکی فەرمی ڕاگەیەنراو. شوێن ڕاگەیاندنی فەرمی بکەون، چونکە ئەمە دەکرێت بگۆڕێت."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "en": "World Health Organization — Meningitis",
+      "ckb": "ڕێکخراوی تەندروستی جیهانی — هەوکردنی پەردەی مێشک"
+    },
+    {
+      "en": "Centers for Disease Control and Prevention — Meningitis",
+      "ckb": "ناوەندەکانی کۆنترۆڵ و خۆپارێزی نەخۆشی — هەوکردنی پەردەی مێشک"
+    },
+    {
+      "en": "Kurdistan Region Ministry of Health and Iraq’s Ministry of Health — public statements reported on 29–30 November 2026",
+      "ckb": "وەزارەتی تەندروستیی هەرێمی کوردستان و وەزارەتی تەندروستیی عێراق — لێدوانە گشتییەکانی ٢٩–٣٠ی تشرینی دووەمی ٢٠٢٦"
+    }
+  ]
+}
